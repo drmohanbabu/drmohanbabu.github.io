@@ -64,3 +64,13 @@ h1,h2,h3{letter-spacing:-.03em}
  .container{width:min(100% - 28px,1160px)}.hero{padding:58px 0}.hero h1{font-size:3.35rem}.hero-photo-wrap{max-width:250px}.status-card{position:static;margin-top:12px}
  .role-grid,.four-grid,.three-grid,.project-grid,.profile-link-grid,.tag-grid,.metrics-grid,.two-grid{grid-template-columns:1fr}.metrics-grid>div:first-child{grid-column:auto}.section{padding:62px 0}.timeline-card{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.copyright{grid-column:auto}
 }
+
+
+.qr-section{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.qr-copy h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;margin:0 0 16px}
+.qr-copy p{color:var(--muted);max-width:650px}
+.qr-url{margin-top:18px;color:var(--brand)!important}
+.qr-card{max-width:420px;justify-self:end;background:white;border:1px solid var(--line);border-radius:22px;padding:14px;box-shadow:var(--shadow)}
+.qr-card img{width:100%;height:auto;border-radius:14px}
+@media(max-width:960px){.qr-section{grid-template-columns:1fr}.qr-card{justify-self:start;max-width:360px}}
+@media(max-width:640px){.qr-card{max-width:300px}}

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://drmohanbabu.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://drmohanbabu.github.io/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/research.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/publications.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/academic.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/editorial.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/innovation.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/projects.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drmohanbabu.github.io/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://drmohanbabu.github.io/</loc></url>
+  <url><loc>https://drmohanbabu.github.io/about.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/research.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/publications.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/academic.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/editorial.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/innovation.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/projects.html</loc></url>
+  <url><loc>https://drmohanbabu.github.io/contact.html</loc></url>
 </urlset>
