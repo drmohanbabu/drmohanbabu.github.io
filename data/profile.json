@@ -1,0 +1,71 @@
+{
+  "display_name": "Mohanbabu",
+  "full_name": "Mohanbabu Bharathi",
+  "public_email": "babuatindia@gmail.com",
+  "headline": "Academic | Materials Researcher | Scientific Editor | R&D & Innovation Consultant",
+  "current_roles": [
+    {
+      "role": "Associate Professor",
+      "organization": "PPG Institute of Technology, Coimbatore",
+      "from": "17-06-2025",
+      "status": "Current"
+    },
+    {
+      "role": "Ethics Editor",
+      "organization": "Asian Research Association",
+      "from": "17-06-2025",
+      "status": "Current"
+    },
+    {
+      "role": "Adjunct Research Faculty",
+      "organization": "Chitkara University",
+      "from": "10-04-2025",
+      "status": "Current"
+    },
+    {
+      "role": "Scientific Advisor",
+      "organization": "IRRD Automations",
+      "status": "Advisory"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ph.D. (Physics)",
+      "institution": "SRMV College of Arts and Science, Coimbatore",
+      "university": "Bharathiar University",
+      "year": "2017"
+    },
+    {
+      "degree": "M.Phil. (Physics)",
+      "institution": "SRMV College of Arts and Science, Coimbatore",
+      "university": "Bharathiar University",
+      "year": "2010"
+    },
+    {
+      "degree": "M.Sc. (Physics)",
+      "institution": "SRMV College of Arts and Science, Coimbatore",
+      "university": "Bharathiar University",
+      "year": "2009"
+    },
+    {
+      "degree": "B.Sc. (Physics)",
+      "institution": "Government Arts College, Coimbatore",
+      "university": "Bharathiar University",
+      "year": "2007"
+    }
+  ],
+  "postdoc": {
+    "role": "Postdoctoral Research Scientist",
+    "institution": "Xiamen University, China",
+    "from": "10-09-2019",
+    "to": "09-09-2021"
+  },
+  "profiles": {
+    "ORCID": "https://orcid.org/0000-0003-3489-5191",
+    "Google Scholar": "https://scholar.google.com/citations?hl=en&user=SSJq5Q8AAAAJ&view_op=list_works&sortby=pubdate",
+    "Scopus": "https://www.scopus.com/pages/authors/57190134949",
+    "Web of Science": "https://www.webofscience.com/wos/author/record/AAS-3941-2021",
+    "LinkedIn": "https://www.linkedin.com/in/bmohanbabu/",
+    "GitHub": "https://github.com/drmohanbabu"
+  }
+}

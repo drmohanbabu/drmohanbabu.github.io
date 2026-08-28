@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drmohanbabu.github.io/sitemap.xml

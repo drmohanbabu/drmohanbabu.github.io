@@ -1,0 +1,18 @@
+{
+  "core_domains": [
+    "Materials Science",
+    "Nanomaterials",
+    "Materials Physics",
+    "Functional Materials",
+    "Energy Materials",
+    "Computational / Materials Physics"
+  ],
+  "current_interdisciplinary_themes": [
+    "Perovskite photovoltaics",
+    "Lithium-ion battery recycling",
+    "Resistive memories and compute-in-memory",
+    "CCUS materials and systems",
+    "AI ethics in STEM and scholarly practice",
+    "Research publication and evidence synthesis"
+  ]
+}

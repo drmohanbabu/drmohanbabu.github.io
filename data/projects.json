@@ -1,0 +1,32 @@
+[
+  {
+    "name": "JobPostIn Consultancy & Development",
+    "category": "Professional Project",
+    "status": "Active",
+    "public_scope": "Selected project planning, systems design and professional consultancy."
+  },
+  {
+    "name": "PANCHAJANYA Trust",
+    "category": "Social Initiative",
+    "status": "Development",
+    "public_scope": "Long-term social and educational initiative."
+  },
+  {
+    "name": "Sarvium Knowledge Hub",
+    "category": "Knowledge Initiative",
+    "status": "Development",
+    "public_scope": "Academic, research and knowledge dissemination platform."
+  },
+  {
+    "name": "Namma Digital Lab",
+    "category": "Digital Knowledge Initiative",
+    "status": "Development",
+    "public_scope": "Practical AI, digital skills, career growth, productivity and research tools."
+  },
+  {
+    "name": "R&D Centre Concept",
+    "category": "Innovation Initiative",
+    "status": "Concept",
+    "public_scope": "Collaborative product research, development and industry-oriented R&D."
+  }
+]
